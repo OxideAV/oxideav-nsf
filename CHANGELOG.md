@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.7](https://github.com/OxideAV/oxideav-nsf/compare/v0.0.6...v0.0.7) - 2026-12-13
+
+### Other
+
+- Use iterator-based loops for strict Clippy on Rust 1.100
+- Repair rustdoc links and mark literal notation as code
+
 ## [0.0.6](https://github.com/OxideAV/oxideav-nsf/compare/v0.0.5...v0.0.6) - 2026-11-07
 
 ### Other
