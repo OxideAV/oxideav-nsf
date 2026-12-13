@@ -5798,8 +5798,8 @@ mod tests {
         // patch_index=0 (custom) and its custom patch bytes are
         // still all zero.
         let chip = Vrc7::new();
-        for ch in 0..6 {
-            assert_eq!(chip.channels[ch].patch_index, 0);
+        for channel in &chip.channels {
+            assert_eq!(channel.patch_index, 0);
         }
         let p = chip.active_patch(0);
         assert_eq!(p, Vrc7Patch::default());
