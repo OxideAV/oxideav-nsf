@@ -1031,7 +1031,7 @@ impl Apu2A03 {
 
     /// The §mixe per-device default gain table — each documented
     /// default mix level ([`MIXE_DEFAULT_MILLIBELS`]) converted to a
-    /// linear gain. Used to seed [`Apu2A03::device_gain`] so that, per
+    /// linear gain. Used to seed `Apu2A03::device_gain` so that, per
     /// the spec's "Any omitted device should instead use a default
     /// mix", a device with no `mixe` entry plays at its documented
     /// level rather than a flat `1.0`.
@@ -1300,7 +1300,7 @@ impl Apu2A03 {
     /// 4 CPU cycles depending on the write's CPU/APU phase, per the
     /// §"Side effects" block of
     /// `docs/audio/nsf/apu-frame-counter-wiki.html` (see
-    /// [`Apu2A03::frame_reset_delay`]). A write on the second (odd)
+    /// `Apu2A03::frame_reset_delay`). A write on the second (odd)
     /// half of an APU cycle takes effect 3 CPU cycles later; a write
     /// on the first (even) half takes 4 — both land on the same APU
     /// phase. Until the reset lands, the old sequence keeps running.

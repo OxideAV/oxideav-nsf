@@ -641,7 +641,7 @@ impl NsfPlayer {
     }
 
     /// 1-based song number for entry `index` of the `psfx` playlist,
-    /// using the same 0→1 base conversion as [`playlist_song`].
+    /// using the same 0→1 base conversion as `playlist_song`.
     pub fn sfx_playlist_song(&self, index: usize) -> Option<u8> {
         self.header
             .metadata

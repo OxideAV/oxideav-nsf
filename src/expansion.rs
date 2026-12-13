@@ -38,7 +38,7 @@ pub struct Vrc6 {
     /// increase)", A = "256x frequency, all oscillators (8 octave
     /// increase)", and "The 256x flag overrides the 16x flag." The
     /// flags "effectively control a 4-bit and 8-bit right shift of
-    /// the 12-bit period registers" — see [`Vrc6::period_shift`].
+    /// the 12-bit period registers" — see `Vrc6::period_shift`.
     pub freq_shift: u8,
     pub halt: bool,
 }
@@ -353,7 +353,7 @@ pub struct Mmc5Pulse {
     pub volume: u8,
     /// `$5000`/`$5004` bit 4 — constant-volume vs envelope select. When
     /// set, `output()` uses `volume` directly; when clear, the envelope
-    /// decay level is used (§"Pulse 1": "the envelope … [is] the same
+    /// decay level is used (§"Pulse 1": "the envelope … \[is\] the same
     /// as their APU counterparts").
     pub constant: bool,
     pub timer_period: u16,

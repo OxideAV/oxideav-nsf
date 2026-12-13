@@ -173,7 +173,7 @@ pub const OAM_DMA_BASE_STALL_CYCLES: u32 = 513;
 /// (`docs/audio/nsf/apu-dma-wiki.html` §"DMC DMA during OAM DMA").
 /// The end-of-window special cases cost 1 (second-to-last put) or 3
 /// (last put) cycles instead and fall out of the cycle-stepped window
-/// walk in [`NesBus::run_oam_window`].
+/// walk in `NesBus::run_oam_window`.
 pub const DMC_DMA_DURING_OAM_STALL_CYCLES: u32 = 2;
 
 // =====================================================================

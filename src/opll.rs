@@ -603,7 +603,7 @@ pub fn pure_sine(phase: u32) -> i32 {
 /// `docs/audio/nsf/opll-ym2413/opll-ym2413-tables.md` §6 (also in
 /// andete's notes, line 264). Volume 0 = loudest, 15 = quietest.
 ///
-/// Used by [`Operator::peak_at_volume`] and the integration tests as a
+/// Used by `Operator::peak_at_volume` and the integration tests as a
 /// hardware-derived ground-truth oracle for the log-sin → exp pipeline.
 pub const PEAK_AMPLITUDE_PER_VOLUME: [u8; 16] =
     [255, 180, 127, 90, 63, 45, 31, 22, 15, 11, 7, 5, 3, 2, 1, 1];
@@ -1879,7 +1879,7 @@ impl TestRegister {
 /// On the VRC7 this register is inert: per
 /// `docs/audio/nsf/vrc7-audio-wiki.html` §"Rhythm Register $0E" the
 /// rhythm-mode bit "is treated as though it were always enabled,
-/// resulting [in] only six audible FM channels", and "the VRC7 has no
+/// resulting \[in\] only six audible FM channels", and "the VRC7 has no
 /// rhythm DAC, so the 5 rhythm channels are always inaudible". See
 /// [`crate::expansion::Vrc7::rhythm_control`].
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq)]
